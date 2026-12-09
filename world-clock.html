@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ساعت جهانی و تبدیل ساعت کشورها | visbimash</title>
+<meta name="description" content="ساعت زنده شهرهای جهان، جستجوی منطقه زمانی کشورها و تبدیل دقیق ساعت بین شهرهای مختلف جهان.">
+<link rel="canonical" href="https://visbimash.xyz/world-clock">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="visbimash">
+<meta property="og:title" content="ساعت جهانی و تبدیل ساعت کشورها | visbimash">
+<meta property="og:description" content="ساعت زنده شهرهای جهان و تبدیل ساعت بین مناطق زمانی.">
+<meta property="og:url" content="https://visbimash.xyz/world-clock">
+<script type="application/json" id="vm-tool">{"group":"world-clock","cat":"time","groupTitle":"ساعت جهانی و تبدیل ساعت","tag":"زمان","lang":"fa","label":"فارسی","title":"ساعت جهانی و تبدیل ساعت","added":"2026-12-09"}</script>
+<style>
+@font-face{font-family:Vazirmatn;font-weight:100 900;font-display:swap;src:url(/vazirmatn.woff2) format("woff2")}
+:root{color-scheme:dark;--bg:#000;--fg:#f5f5f5;--mute:#858585;--line:#242424;--line2:#393939;--panel:#090909}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:300 16px/1.85 Vazirmatn,"Noto Sans Arabic","Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.w{max-width:760px;margin:0 auto;padding:0 24px}header{height:64px;display:flex;align-items:center;justify-content:space-between}
+.brand{font:500 14px/1 system-ui,sans-serif;direction:ltr;text-decoration:none}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+.hero{padding:clamp(62px,13vh,125px) 0 34px}
+h1{font-size:clamp(31px,6.5vw,48px);font-weight:500;line-height:1.45;margin:0}
+.hero p{color:var(--mute);margin:12px 0 0;max-width:34em}
+.section{margin-top:42px}.section h2{font-size:16px;font-weight:400;color:var(--mute);margin:0 0 12px}
+.live-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.live-head h2{margin:0}.now{font:400 13px system-ui;color:var(--mute);direction:ltr}
+.search{margin:20px 0 8px}.search input{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line2);border-radius:0;padding:10px 0;color:var(--fg);outline:0;font-size:20px}
+.search input:focus{border-color:#eee;box-shadow:0 1px #eee}.search input::placeholder{color:#555}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.clock{border:1px solid var(--line);padding:14px 15px;min-width:0;background:var(--panel)}
+.clock .place{font-size:15px;font-weight:450;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.clock .zone{font:12px system-ui;color:var(--mute);direction:ltr;text-align:right;overflow-wrap:anywhere}
+.clock .time{font:300 clamp(26px,5vw,34px)/1.35 system-ui;direction:ltr;text-align:right;letter-spacing:-1px;margin-top:8px;font-variant-numeric:tabular-nums}
+.clock .date{font-size:12px;color:var(--mute);margin-top:2px}
+.clock .offset{font:12px system-ui;color:var(--mute);direction:ltr;text-align:right}
+.list{border-top:1px solid var(--line)}.city{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.city-main{min-width:0}.city-name{font-size:15px}.city-zone{font:11px system-ui;color:var(--mute);direction:ltr;overflow-wrap:anywhere}
+.city-time{font:18px system-ui;direction:ltr;white-space:nowrap;font-variant-numeric:tabular-nums}
+.small-btn{background:transparent;border:1px solid var(--line2);padding:5px 10px;color:var(--mute);font-size:12px}
+.small-btn:hover{color:var(--fg);border-color:#777}
+.panel{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0}
+.field{display:flex;flex-direction:column;gap:6px;margin:0 0 15px}.field label{font-size:13px;color:var(--mute)}
+.field select,.field input{width:100%;min-width:0;background:#050505;border:1px solid var(--line2);border-radius:0;padding:10px 11px;outline:0}
+.field select:focus,.field input:focus{border-color:#aaa}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.result{margin-top:18px;padding:15px 0;border-top:1px solid var(--line);display:none}
+.result .big{font:300 clamp(30px,7vw,42px) system-ui;direction:ltr;text-align:right;font-variant-numeric:tabular-nums}
+.result .sub{color:var(--mute);font-size:13px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.note{font-size:12px;color:var(--mute);margin-top:12px}
+.empty{color:var(--mute);padding:16px 0}
+.langs{display:flex;flex-wrap:wrap;gap:5px 14px;margin:44px 0 12px;font-size:13px}.langs button{border:0;background:none;color:var(--mute);padding:2px 0}.langs button.active{color:var(--fg);border-bottom:1px solid var(--fg)}
+footer{margin:55px 0 30px;color:var(--mute);font-size:13px;direction:ltr;text-align:right}
+[hidden]{display:none!important}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.clock{display:grid;grid-template-columns:1fr auto;align-items:center}.clock .time{grid-column:2;grid-row:1/3;margin:0 0 0 8px}.clock .date,.clock .offset{grid-column:1}.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body><div class="w">
+<header><a class="brand" href="/">visbimash</a><span id="headerLabel" style="font-size:12px;color:var(--mute)">زمان جهان</span></header>
+<main>
+<section class="hero">
+<h1 id="title">ساعت جهان،<br>در یک نگاه.</h1>
+<p id="intro">ساعت زنده شهرهای مهم دنیا را ببینید و زمان را بین مناطق زمانی مختلف تبدیل کنید.</p>
+</section>
+<nav class="langs" id="languages" aria-label="Language">
+<button class="active" data-lang="fa">فارسی</button><button data-lang="en">English</button><button data-lang="es">Español</button><button data-lang="fr">Français</button><button data-lang="de">Deutsch</button><button data-lang="pt">Português</button><button data-lang="ar">العربية</button><button data-lang="ru">Русский</button><button data-lang="zh">中文</button><button data-lang="hi">हिन्दी</button><button data-lang="ja">日本語</button><button data-lang="tr">Türkçe</button>
+</nav>
+<section class="section">
+<div class="live-head"><h2 id="featuredTitle">ساعت زنده شهرهای مهم</h2><span class="now" id="utcNow">UTC</span></div>
+<div class="grid" id="featured"></div>
+</section>
+<section class="section">
+<h2 id="allTitle">جستجو در مناطق زمانی جهان</h2>
+<div class="search"><input id="search" type="search" placeholder="نام شهر، کشور یا منطقه زمانی..." autocomplete="off"></div>
+<div class="list" id="zoneList" aria-live="polite"></div>
+<p class="note" id="zoneNote">فهرست بر اساس مناطق زمانی استاندارد IANA مرورگر ساخته می‌شود؛ بعضی کشورها چند منطقه زمانی دارند.</p>
+</section>
+<section class="section">
+<h2 id="convertTitle">تبدیل ساعت بین شهرها</h2>
+<div class="panel">
+<div class="field"><label id="fromLabel" for="fromZone">از منطقه زمانی</label><select id="fromZone"></select></div>
+<div class="field"><label id="dateLabel" for="dateTime">تاریخ و ساعت مبدأ</label><input id="dateTime" type="datetime-local"></div>
+<div class="field"><label id="toLabel" for="toZone">به منطقه زمانی</label><select id="toZone"></select></div>
+<div class="actions"><button class="small-btn" id="convertBtn">تبدیل ساعت</button><button class="small-btn" id="swapBtn">جابه‌جایی مبدأ و مقصد ↔</button></div>
+<div class="result" id="conversion" aria-live="polite"><div class="sub" id="resultFrom"></div><div class="big" id="resultTime"></div><div class="sub" id="resultDate"></div><div class="sub" id="resultZone"></div></div>
+<p class="note" id="convertNote">تبدیل با قواعد منطقه زمانی و تغییر ساعت تابستانی انجام می‌شود. ساعت‌ها بر اساس زمان دستگاه شما به‌روز می‌شوند.</p>
+</div>
+</section>
+</main>
+<footer>visbimash.xyz</footer>
+</div>
+<script>
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id)};
+var lang='fa',zones=[],filtered=[],clockTimer=null;
+var translations={
+fa:{dir:'rtl',header:'زمان جهان',title:'ساعت جهان،<br>در یک نگاه.',intro:'ساعت زنده شهرهای مهم دنیا را ببینید و زمان را بین مناطق زمانی مختلف تبدیل کنید.',featured:'ساعت زنده شهرهای مهم',all:'جستجو در مناطق زمانی جهان',search:'نام شهر، کشور یا منطقه زمانی...',note:'فهرست بر اساس مناطق زمانی استاندارد IANA مرورگر ساخته می‌شود؛ بعضی کشورها چند منطقه زمانی دارند.',convert:'تبدیل ساعت بین شهرها',from:'از منطقه زمانی',date:'تاریخ و ساعت مبدأ',to:'به منطقه زمانی',button:'تبدیل ساعت',swap:'جابه‌جایی مبدأ و مقصد ↔',convertNote:'تبدیل با قواعد منطقه زمانی و تغییر ساعت تابستانی انجام می‌شود. ساعت‌ها بر اساس زمان دستگاه شما به‌روز می‌شوند.',fromResult:'زمان در مقصد',invalid:'تاریخ و ساعت معتبر وارد کنید.',empty:'منطقه‌ای پیدا نشد.',today:'امروز',tomorrow:'فردا',yesterday:'دیروز',utc:'زمان هماهنگ جهانی'},
+en:{dir:'ltr',header:'WORLD TIME',title:'World time,<br>at a glance.',intro:'Live clocks for major cities and accurate time conversion across global time zones.',featured:'Live clocks · Major cities',all:'Search world time zones',search:'Search city, country or time zone...',note:'The list uses the browser’s IANA time-zone database. Some countries have multiple time zones.',convert:'Convert time between cities',from:'From time zone',date:'Source date and time',to:'To time zone',button:'Convert time',swap:'Swap source and destination ↔',convertNote:'Conversion follows local time-zone rules, including daylight-saving changes.',fromResult:'Time at destination',invalid:'Enter a valid date and time.',empty:'No matching time zone.',today:'Today',tomorrow:'Tomorrow',yesterday:'Yesterday',utc:'Coordinated Universal Time'},
+es:{dir:'ltr',header:'HORA MUNDIAL',title:'La hora del mundo,<br>de un vistazo.',intro:'Relojes en directo de ciudades importantes y conversión entre zonas horarias.',featured:'Relojes en directo · Ciudades principales',all:'Buscar zonas horarias',search:'Buscar ciudad, país o zona horaria...',note:'La lista utiliza la base IANA del navegador. Algunos países tienen varias zonas horarias.',convert:'Convertir la hora entre ciudades',from:'Desde la zona horaria',date:'Fecha y hora de origen',to:'A la zona horaria',button:'Convertir hora',swap:'Intercambiar origen y destino ↔',convertNote:'La conversión respeta las reglas locales y los cambios de horario de verano.',fromResult:'Hora en destino',invalid:'Introduce una fecha y hora válidas.',empty:'No se encontraron zonas.',today:'Hoy',tomorrow:'Mañana',yesterday:'Ayer',utc:'Tiempo universal coordinado'},
+fr:{dir:'ltr',header:'HEURE MONDIALE',title:'L’heure du monde,<br>en un coup d’œil.',intro:'Horloges en direct des grandes villes et conversion entre fuseaux horaires.',featured:'Horloges en direct · Grandes villes',all:'Rechercher des fuseaux horaires',search:'Rechercher une ville, un pays ou un fuseau...',note:'La liste utilise la base IANA du navigateur. Certains pays ont plusieurs fuseaux horaires.',convert:'Convertir l’heure entre villes',from:'Depuis le fuseau horaire',date:'Date et heure source',to:'Vers le fuseau horaire',button:'Convertir',swap:'Inverser source et destination ↔',convertNote:'La conversion tient compte des règles locales et de l’heure d’été.',fromResult:'Heure à destination',invalid:'Saisissez une date et une heure valides.',empty:'Aucun fuseau trouvé.',today:'Aujourd’hui',tomorrow:'Demain',yesterday:'Hier',utc:'Temps universel coordonné'},
+de:{dir:'ltr',header:'WELTZEIT',title:'Weltzeit,<br>auf einen Blick.',intro:'Live-Uhren wichtiger Städte und Zeitumrechnung zwischen Zeitzonen weltweit.',featured:'Live-Uhren · Wichtige Städte',all:'Zeitzonen weltweit suchen',search:'Stadt, Land oder Zeitzone suchen...',note:'Die Liste nutzt die IANA-Zeitzonendaten des Browsers. Einige Länder haben mehrere Zeitzonen.',convert:'Uhrzeit zwischen Städten umrechnen',from:'Ausgangszeitzone',date:'Datum und Uhrzeit der Quelle',to:'Zielzeitzone',button:'Umrechnen',swap:'Quelle und Ziel tauschen ↔',convertNote:'Die Umrechnung berücksichtigt lokale Regeln und Sommerzeit.',fromResult:'Uhrzeit am Zielort',invalid:'Bitte ein gültiges Datum und eine gültige Uhrzeit eingeben.',empty:'Keine Zeitzone gefunden.',today:'Heute',tomorrow:'Morgen',yesterday:'Gestern',utc:'Koordinierte Weltzeit'},
+pt:{dir:'ltr',header:'HORA MUNDIAL',title:'A hora do mundo,<br>num relance.',intro:'Relógios ao vivo das principais cidades e conversão entre fusos horários.',featured:'Relógios ao vivo · Cidades importantes',all:'Pesquisar fusos horários',search:'Pesquisar cidade, país ou fuso horário...',note:'A lista usa a base IANA do navegador. Alguns países têm vários fusos horários.',convert:'Converter hora entre cidades',from:'Do fuso horário',date:'Data e hora de origem',to:'Para o fuso horário',button:'Converter hora',swap:'Trocar origem e destino ↔',convertNote:'A conversão considera as regras locais e o horário de verão.',fromResult:'Hora no destino',invalid:'Insira uma data e hora válidas.',empty:'Nenhum fuso encontrado.',today:'Hoje',tomorrow:'Amanhã',yesterday:'Ontem',utc:'Tempo Universal Coordenado'},
+ar:{dir:'rtl',header:'الوقت العالمي',title:'توقيت العالم،<br>في لمحة واحدة.',intro:'ساعات مباشرة للمدن المهمة وتحويل دقيق للوقت بين المناطق الزمنية.',featured:'ساعات مباشرة · مدن مهمة',all:'ابحث في المناطق الزمنية',search:'ابحث عن مدينة أو دولة أو منطقة زمنية...',note:'تستخدم القائمة قاعدة المناطق الزمنية IANA في المتصفح. بعض الدول لديها عدة مناطق زمنية.',convert:'تحويل الوقت بين المدن',from:'من المنطقة الزمنية',date:'تاريخ ووقت المصدر',to:'إلى المنطقة الزمنية',button:'تحويل الوقت',swap:'تبديل المصدر والوجهة ↔',convertNote:'يراعي التحويل قواعد المنطقة الزمنية والتوقيت الصيفي.',fromResult:'الوقت في الوجهة',invalid:'أدخل تاريخاً ووقتاً صالحين.',empty:'لم يتم العثور على منطقة زمنية.',today:'اليوم',tomorrow:'غداً',yesterday:'أمس',utc:'التوقيت العالمي المنسق'},
+ru:{dir:'ltr',header:'МИРОВОЕ ВРЕМЯ',title:'Время мира<br>одним взглядом.',intro:'Часы крупных городов в реальном времени и перевод времени между часовыми поясами.',featured:'Часы онлайн · Крупные города',all:'Поиск часовых поясов',search:'Город, страна или часовой пояс...',note:'Список использует базу часовых поясов IANA браузера. В некоторых странах несколько поясов.',convert:'Перевод времени между городами',from:'Исходный часовой пояс',date:'Исходные дата и время',to:'Целевой часовой пояс',button:'Перевести время',swap:'Поменять местами ↔',convertNote:'Учитываются местные правила и переходы на летнее время.',fromResult:'Время в пункте назначения',invalid:'Введите корректные дату и время.',empty:'Часовые пояса не найдены.',today:'Сегодня',tomorrow:'Завтра',yesterday:'Вчера',utc:'Всемирное координированное время'},
+zh:{dir:'ltr',header:'世界时间',title:'世界时间，<br>一目了然。',intro:'查看全球主要城市的实时时钟，并在不同时区之间准确换算时间。',featured:'主要城市实时时钟',all:'搜索全球时区',search:'搜索城市、国家或时区...',note:'列表使用浏览器内置的 IANA 时区数据库。部分国家拥有多个时区。',convert:'城市之间的时间转换',from:'来源时区',date:'来源日期和时间',to:'目标时区',button:'转换时间',swap:'交换来源和目标 ↔',convertNote:'转换会遵循当地时区规则并自动处理夏令时。',fromResult:'目标地点时间',invalid:'请输入有效的日期和时间。',empty:'没有找到时区。',today:'今天',tomorrow:'明天',yesterday:'昨天',utc:'协调世界时'},
+hi:{dir:'ltr',header:'विश्व समय',title:'दुनिया का समय,<br>एक नज़र में।',intro:'प्रमुख शहरों की लाइव घड़ियाँ और दुनिया के समय क्षेत्रों के बीच सटीक समय रूपांतरण।',featured:'लाइव घड़ियाँ · प्रमुख शहर',all:'विश्व समय क्षेत्र खोजें',search:'शहर, देश या समय क्षेत्र खोजें...',note:'सूची ब्राउज़र के IANA समय-क्षेत्र डेटाबेस का उपयोग करती है। कुछ देशों में कई समय क्षेत्र हैं।',convert:'शहरों के बीच समय बदलें',from:'स्रोत समय क्षेत्र',date:'स्रोत दिनांक और समय',to:'लक्ष्य समय क्षेत्र',button:'समय बदलें',swap:'स्रोत और लक्ष्य बदलें ↔',convertNote:'रूपांतरण स्थानीय नियमों और डेलाइट सेविंग को ध्यान में रखता है।',fromResult:'लक्ष्य स्थान का समय',invalid:'मान्य दिनांक और समय दर्ज करें।',empty:'कोई समय क्षेत्र नहीं मिला।',today:'आज',tomorrow:'कल',yesterday:'बीता कल',utc:'समन्वित सार्वभौमिक समय'},
+ja:{dir:'ltr',header:'世界時計',title:'世界の時刻を<br>ひと目で。',intro:'主要都市のライブ時計と、世界のタイムゾーン間の正確な時刻変換。',featured:'主要都市のライブ時計',all:'世界のタイムゾーンを検索',search:'都市、国、タイムゾーンを検索...',note:'一覧はブラウザーの IANA タイムゾーンデータを使用します。一部の国には複数のタイムゾーンがあります。',convert:'都市間の時刻変換',from:'変換元のタイムゾーン',date:'変換元の日付と時刻',to:'変換先のタイムゾーン',button:'時刻を変換',swap:'変換元と変換先を入れ替え ↔',convertNote:'現地のタイムゾーン規則と夏時間を反映します。',fromResult:'変換先の時刻',invalid:'有効な日付と時刻を入力してください。',empty:'タイムゾーンが見つかりません。',today:'今日',tomorrow:'明日',yesterday:'昨日',utc:'協定世界時'},
+tr:{dir:'ltr',header:'DÜNYA SAATİ',title:'Dünya saati,<br>bir bakışta.',intro:'Önemli şehirlerin canlı saatleri ve dünya saat dilimleri arasında doğru saat dönüşümü.',featured:'Canlı saatler · Önemli şehirler',all:'Dünya saat dilimlerinde ara',search:'Şehir, ülke veya saat dilimi ara...',note:'Liste tarayıcının IANA saat dilimi veritabanını kullanır. Bazı ülkelerde birden fazla saat dilimi vardır.',convert:'Şehirler arasında saat dönüştür',from:'Kaynak saat dilimi',date:'Kaynak tarih ve saat',to:'Hedef saat dilimi',button:'Saati dönüştür',swap:'Kaynak ve hedefi değiştir ↔',convertNote:'Dönüşüm yerel saat dilimi kurallarını ve yaz saatini dikkate alır.',fromResult:'Hedef konumdaki saat',invalid:'Geçerli bir tarih ve saat girin.',empty:'Saat dilimi bulunamadı.',today:'Bugün',tomorrow:'Yarın',yesterday:'Dün',utc:'Eşgüdümlü Evrensel Zaman'}
+};
+var featuredZones=['Pacific/Honolulu','America/Los_Angeles','America/Denver','America/Chicago','America/New_York','America/Sao_Paulo','Europe/London','Europe/Paris','Europe/Berlin','Europe/Istanbul','Africa/Cairo','Asia/Dubai','Asia/Karachi','Asia/Kolkata','Asia/Dhaka','Asia/Bangkok','Asia/Shanghai','Asia/Tokyo','Australia/Sydney','Pacific/Auckland'];
+var displayNames={};
+function dn(locale){try{return new Intl.DisplayNames([locale],{type:'region'})}catch(e){return null}}
+function cityLabel(z,locale){var parts=z.split('/'),city=parts[parts.length-1].replace(/_/g,' ');try{return new Intl.DisplayNames([locale],{type:'language'}).of(city.toLowerCase())||city}catch(e){return city}}
+function offset(z,date){try{return new Intl.DateTimeFormat('en-US',{timeZone:z,timeZoneName:'shortOffset'}).formatToParts(date).find(p=>p.type==='timeZoneName').value.replace('GMT','UTC')}catch(e){return ''}}
+function fmt(z,date,opts){return new Intl.DateTimeFormat(lang==='fa'?'fa-IR':lang==='ar'?'ar':lang==='zh'?'zh-CN':lang==='hi'?'hi-IN':lang+'-'+(lang==='en'?'US':lang==='pt'?'BR':lang==='es'?'ES':lang==='fr'?'FR':lang==='de'?'DE':lang==='ru'?'RU':lang==='ja'?'JP':'TR'),Object.assign({timeZone:z},opts)).format(date)}
+function prettyZone(z){return z.replace(/_/g,' ').replace(/\//g,' / ')}
+function labelZone(z){var city=z.split('/').pop().replace(/_/g,' ');return city+' · '+prettyZone(z)}
+function buildZones(){
+ try{zones=Intl.supportedValuesOf('timeZone')}catch(e){zones=['Etc/UTC'].concat(featuredZones)}
+ zones=Array.from(new Set(zones.concat(featuredZones))).sort();
+ var from=$('fromZone'),to=$('toZone');
+ zones.forEach(function(z){var a=document.createElement('option'),b=document.createElement('option');a.value=b.value=z;a.textContent=b.textContent=labelZone(z);from.appendChild(a);to.appendChild(b)});
+ from.value=Intl.DateTimeFormat().resolvedOptions().timeZone||'Etc/UTC';to.value='Asia/Tokyo';
+ renderFeatured();renderList();
+}
+function renderFeatured(){
+ var box=$('featured'),now=new Date();box.innerHTML='';
+ featuredZones.forEach(function(z){
+ if(!zones.includes(z))return;
+ var el=document.createElement('div');el.className='clock';el.dataset.zone=z;
+ var name=document.createElement('div');name.className='place';name.textContent=labelZone(z).split(' · ')[0];
+ var zone=document.createElement('div');zone.className='zone';zone.textContent=z;
+ var time=document.createElement('div');time.className='time';
+ var date=document.createElement('div');date.className='date';
+ var off=document.createElement('div');off.className='offset';
+ el.append(name,zone,time,date,off);box.appendChild(el);updateClock(el,now);
+ });
+}
+function updateClock(el,now){
+ var z=el.dataset.zone;
+ el.querySelector('.time').textContent=fmt(z,now,{hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false});
+ el.querySelector('.date').textContent=fmt(z,now,{weekday:'long',year:'numeric',month:'short',day:'numeric'});
+ el.querySelector('.offset').textContent=offset(z,now);
+}
+function renderList(){
+ var q=$('search').value.trim().toLowerCase(),box=$('zoneList'),matches=zones.filter(function(z){return !q||z.toLowerCase().replace(/_/g,' ').includes(q)});
+ box.innerHTML='';
+ if(!matches.length){var p=document.createElement('p');p.className='empty';p.textContent=translations[lang].empty;box.appendChild(p);return}
+ matches.slice(0,100).forEach(function(z){
+ var row=document.createElement('div');row.className='city';
+ var main=document.createElement('div');main.className='city-main';
+ var name=document.createElement('div');name.className='city-name';name.textContent=labelZone(z);
+ var zn=document.createElement('div');zn.className='city-zone';zn.textContent=z;
+ var time=document.createElement('div');time.className='city-time';time.dataset.zone=z;time.textContent=fmt(z,new Date(),{hour:'2-digit',minute:'2-digit',hour12:false});
+ var btn=document.createElement('button');btn.className='small-btn';btn.textContent=lang==='fa'?'انتخاب':lang==='ar'?'اختيار':lang==='zh'?'选择':lang==='ja'?'選択':lang==='hi'?'चुनें':lang==='tr'?'Seç':lang==='ru'?'Выбрать':'Select';btn.type='button';btn.addEventListener('click',function(){ $('toZone').value=z;$('toZone').scrollIntoView({behavior:'smooth',block:'center'});});
+ main.append(name,zn);row.append(main,time,btn);box.appendChild(row);
+ });
+}
+function updateListTimes(now){document.querySelectorAll('.city-time').forEach(function(el){el.textContent=fmt(el.dataset.zone,now,{hour:'2-digit',minute:'2-digit',hour12:false})})}
+function applyLanguage(l){
+ lang=translations[l]?l:'en';var t=translations[lang],rtl=t.dir==='rtl';document.documentElement.lang=lang;document.documentElement.dir=t.dir;
+ $('headerLabel').textContent=t.header;$('title').innerHTML=t.title;$('intro').textContent=t.intro;$('featuredTitle').textContent=t.featured;$('allTitle').textContent=t.all;$('search').placeholder=t.search;$('zoneNote').textContent=t.note;$('convertTitle').textContent=t.convert;$('fromLabel').textContent=t.from;$('dateLabel').textContent=t.date;$('toLabel').textContent=t.to;$('convertBtn').textContent=t.button;$('swapBtn').textContent=t.swap;$('convertNote').textContent=t.convertNote;
+ document.querySelectorAll('#languages button').forEach(function(b){b.classList.toggle('active',b.dataset.lang===lang)});
+ renderFeatured();renderList();if($('conversion').style.display==='block')convert();
+}
+function toUtcFromLocalInput(value,zone){
+ var m=value.match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})$/);if(!m)return null;
+ var target=Date.UTC(+m[1],+m[2]-1,+m[3],+m[4],+m[5]),guess=target;
+ for(var i=0;i<4;i++){var parts=new Intl.DateTimeFormat('en-CA',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date(guess)),o={};parts.forEach(function(p){o[p.type]=p.value});
+ var represented=Date.UTC(+o.year,+o.month-1,+o.day,+o.hour,+o.minute);guess+=target-represented;}
+ var check=new Intl.DateTimeFormat('en-CA',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date(guess)),c={};check.forEach(function(p){c[p.type]=p.value});
+ if(Date.UTC(+c.year,+c.month-1,+c.day,+c.hour,+c.minute)!==target)return null;
+ return new Date(guess);
+}
+function convert(){
+ var from=$('fromZone').value,to=$('toZone').value,d=toUtcFromLocalInput($('dateTime').value,from),t=translations[lang],box=$('conversion');
+ box.style.display='block';
+ if(!d){$('resultFrom').textContent=t.invalid;$('resultTime').textContent='';$('resultDate').textContent='';$('resultZone').textContent='';return}
+ $('resultFrom').textContent=t.fromResult+' · '+labelZone(to);
+ $('resultTime').textContent=fmt(to,d,{hour:'2-digit',minute:'2-digit',hour12:false});
+ $('resultDate').textContent=fmt(to,d,{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+ $('resultZone').textContent=prettyZone(to)+' · '+offset(to,d);
+}
+function localInputNow(zone){
+ var d=new Date(),parts=new Intl.DateTimeFormat('en-CA',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(d),o={};parts.forEach(function(p){o[p.type]=p.value});
+ return o.year+'-'+o.month+'-'+o.day+'T'+o.hour+':'+o.minute;
+}
+$('search').addEventListener('input',renderList);
+$('convertBtn').addEventListener('click',convert);
+$('swapBtn').addEventListener('click',function(){var a=$('fromZone').value;$('fromZone').value=$('toZone').value;$('toZone').value=a;convert()});
+$('fromZone').addEventListener('change',function(){$('dateTime').value=localInputNow($('fromZone').value)});
+$('languages').addEventListener('click',function(e){var b=e.target.closest('button[data-lang]');if(b)applyLanguage(b.dataset.lang)});
+buildZones();$('dateTime').value=localInputNow($('fromZone').value);
+$('utcNow').textContent='UTC '+new Intl.DateTimeFormat('en-GB',{timeZone:'UTC',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).format(new Date());
+clockTimer=setInterval(function(){var now=new Date();document.querySelectorAll('.clock').forEach(function(el){updateClock(el,now)});updateListTimes(now);$('utcNow').textContent='UTC '+new Intl.DateTimeFormat('en-GB',{timeZone:'UTC',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).format(now)},1000);
+applyLanguage('fa');
+})();
+</script>
+</body></html>
