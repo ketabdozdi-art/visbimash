@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بارکد ساز آنلاین | ساخت و دانلود بارکد رایگان | visbimash</title>
+<meta name="description" content="با بارکد ساز آنلاین visbimash بارکدهای Code 128، EAN-13 و UPC-A را رایگان بسازید. پیش‌نمایش فوری، محاسبه رقم کنترل و دانلود تصویر SVG و PNG؛ بدون ثبت‌نام و بدون ارسال اطلاعات.">
+<link rel="canonical" href="https://visbimash.xyz/barcode-generator">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fa_IR">
+<meta property="og:site_name" content="visbimash">
+<meta property="og:title" content="بارکد ساز آنلاین | ساخت و دانلود بارکد رایگان">
+<meta property="og:description" content="ساخت بارکدهای Code 128، EAN-13 و UPC-A با پیش‌نمایش فوری و دانلود SVG یا PNG.">
+<meta property="og:url" content="https://visbimash.xyz/barcode-generator">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="بارکد ساز آنلاین | visbimash">
+<meta name="twitter:description" content="بارکدهای خطی بسازید و در قالب SVG یا PNG دریافت کنید.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"بارکد ساز آنلاین","url":"https://visbimash.xyz/barcode-generator","description":"ابزار رایگان ساخت بارکدهای خطی Code 128، EAN-13 و UPC-A با امکان پیش‌نمایش و دانلود SVG و PNG.","applicationCategory":"UtilitiesApplication","operatingSystem":"All","inLanguage":"fa","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isPartOf":{"@type":"WebSite","name":"visbimash","url":"https://visbimash.xyz"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://visbimash.xyz/"},{"@type":"ListItem","position":2,"name":"بارکد ساز","item":"https://visbimash.xyz/barcode-generator"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"بارکد ساز آنلاین چه نوع بارکدهایی تولید می‌کند؟","acceptedAnswer":{"@type":"Answer","text":"این ابزار بارکدهای خطی Code 128، EAN-13 و UPC-A را تولید می‌کند. Code 128 برای متن و داده‌های عددی یا ترکیبی مناسب است؛ EAN-13 و UPC-A برای شناسه‌های عددی کالا به‌کار می‌روند."}},
+{"@type":"Question","name":"آیا رقم کنترل EAN-13 و UPC-A محاسبه می‌شود؟","acceptedAnswer":{"@type":"Answer","text":"بله. اگر رقم کنترل را وارد نکنید، ابزار آن را محاسبه می‌کند. اگر همه رقم‌ها را وارد کنید، رقم کنترل بررسی می‌شود و در صورت نادرست بودن، بارکد ساخته نمی‌شود."}},
+{"@type":"Question","name":"کدام نوع بارکد برای متن فارسی مناسب است؟","acceptedAnswer":{"@type":"Answer","text":"Code 128 برای نویسه‌های ASCII قابل‌چاپ مناسب است و متن فارسی را مستقیماً رمزگذاری نمی‌کند. برای محتوای فارسی، از شناسه یا نشانی مناسب دیگری استفاده کنید."}},
+{"@type":"Question","name":"تفاوت Code 128 و EAN-13 چیست؟","acceptedAnswer":{"@type":"Answer","text":"Code 128 می‌تواند حروف و اعداد ASCII را در خود نگه دارد. EAN-13 یک قالب عددی ۱۳ رقمی با رقم کنترل است که معمولاً برای شناسه کالا استفاده می‌شود."}},
+{"@type":"Question","name":"آیا اطلاعات واردشده به سرور ارسال می‌شود؟","acceptedAnswer":{"@type":"Answer","text":"خیر. ساخت بارکد در مرورگر انجام می‌شود و متن واردشده برای تولید بارکد به سرور یا سرویس خارجی فرستاده نمی‌شود."}},
+{"@type":"Question","name":"چطور بارکد را دانلود کنم؟","acceptedAnswer":{"@type":"Answer","text":"پس از ساخت بارکد، گزینه دانلود SVG را برای فایل برداری و گزینه دانلود PNG را برای تصویر معمولی انتخاب کنید."}}
+]}
+</script>
+<script type="application/json" id="vm-tool">{"group":"barcode","cat":"barcode","groupTitle":"ابزارهای بارکد","tag":"بارکد","lang":"fa","label":"فارسی","title":"بارکد ساز","added":"2026-12-09"}</script>
+<style>
+@font-face{font-family:Vazirmatn;font-weight:100 900;font-display:swap;src:url(/vazirmatn.woff2) format("woff2")}
+:root{color-scheme:dark;--bg:#000;--fg:#f5f5f5;--mute:#8a8a8a;--line:#1b1b1b;--line2:#333;--err:#ff6b6b}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:300 16px/1.85 Vazirmatn,"Noto Sans Arabic UI","Noto Sans Arabic","Segoe UI",system-ui,Tahoma,sans-serif;word-spacing:-.05em;-webkit-font-smoothing:antialiased}
+a{color:inherit}.w{max-width:680px;margin:0 auto;padding:0 24px}
+header{height:64px;display:flex;align-items:center}
+.brand{font:500 14px/1 system-ui,sans-serif;direction:ltr;text-decoration:none}
+h1{margin:clamp(70px,15vh,150px) 0 0;font-weight:500;font-size:clamp(30px,6.4vw,52px);line-height:1.4;word-spacing:-.08em}
+.lead{margin:14px 0 0;color:var(--mute);max-width:26em}
+form{margin-top:clamp(44px,8vh,80px)}
+.mode{display:flex;gap:22px;margin-bottom:28px}
+.mode button{font:inherit;font-size:15px;background:none;border:0;border-bottom:1px solid transparent;color:var(--mute);padding:2px 0;cursor:pointer}
+.mode button.on{color:var(--fg);border-bottom-color:var(--fg)}
+label{display:block;font-size:14px;color:var(--mute);line-height:1.7}
+input,select,textarea{width:100%;font:300 clamp(20px,4.8vw,27px)/1.5 Vazirmatn,"Noto Sans Arabic UI","Noto Sans Arabic","Segoe UI",system-ui,sans-serif;color:var(--fg);background:transparent;border:0;border-bottom:1px solid var(--line2);border-radius:0;padding:3px 0 7px;outline:0;appearance:none;min-width:0}
+textarea{font-size:17px;line-height:1.9;resize:vertical;min-height:94px}
+input::placeholder,textarea::placeholder{color:#444}
+input:focus,select:focus,textarea:focus{border-bottom-color:var(--fg);box-shadow:0 1px 0 0 var(--fg)}
+select{cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%238a8a8a' stroke-width='1.4'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:left 2px center;padding-left:22px}
+select option{background:#111;color:#f5f5f5}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.field{margin-bottom:26px}
+.hint{font-size:13px;color:var(--mute);margin:7px 0 0}
+.actions{display:flex;flex-wrap:wrap;gap:20px;margin-top:26px}
+.action{font:400 15px/1.8 Vazirmatn,system-ui;background:none;border:0;border-bottom:1px solid var(--line2);padding:5px 0;color:var(--fg);cursor:pointer}
+.action:hover{border-color:var(--fg)}
+.action:disabled{opacity:.35;cursor:not-allowed}
+button:focus-visible,a:focus-visible{outline:2px solid var(--fg);outline-offset:5px}
+#error{color:var(--err);font-size:14px;min-height:1.8em;margin:20px 0 0}
+.result{margin-top:clamp(42px,8vh,76px);min-height:260px}
+.result-head{font-size:14px;color:var(--mute);margin:0 0 12px}
+.preview{display:flex;align-items:center;justify-content:center;min-height:190px;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+.preview svg{display:block;width:100%;height:auto;max-height:230px}
+.preview:empty{background:transparent;border:0;min-height:0}
+.value{font:400 14px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--mute);direction:ltr;text-align:center;overflow-wrap:anywhere;margin:14px 0 0}
+.status{color:var(--mute);font-size:14px;min-height:1.8em;margin:10px 0 0}
+.copy{margin-top:clamp(90px,16vh,160px);max-width:36em}
+.copy h2{font-size:21px;font-weight:500;margin:44px 0 9px;line-height:1.6}
+.copy h2:first-child{margin-top:0}
+.copy h3{font-size:17px;font-weight:500;margin:28px 0 6px}
+.copy p{margin:0 0 16px;color:#b8b8b8}
+.copy ul{padding-right:22px;color:#b8b8b8;margin:0 0 18px}
+.copy li{padding:2px 0}
+.copy details{border-bottom:1px solid var(--line)}
+.copy details:first-of-type{border-top:1px solid var(--line)}
+.copy summary{cursor:pointer;list-style:none;padding:14px 0;font-weight:400;display:flex;justify-content:space-between;gap:16px;line-height:1.7}
+.copy summary::-webkit-details-marker{display:none}
+.copy summary:after{content:"+";color:var(--mute);font-size:20px;line-height:1.3;flex:none}
+.copy details[open] summary:after{content:"–"}
+.copy details p{margin:0 0 16px;color:var(--mute);font-size:15px}
+.faq{margin-top:54px}
+footer{margin:110px 0 36px;color:var(--mute);font-size:13px;direction:ltr;text-align:right}
+[hidden]{display:none!important}
+@media(max-width:420px){.g{gap:16px}.actions{gap:16px}.preview{min-height:160px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="w">
+<header><a class="brand" href="/">visbimash</a></header>
+<main>
+<h1>بارکد ساز</h1>
+<p class="lead">بارکد خطی بسازید، پیش‌نمایش بگیرید و فایل آن را با کیفیت دلخواه دریافت کنید.</p>
+<form id="form" novalidate>
+<div class="mode" role="group" aria-label="نوع بارکد">
+<button type="button" class="on" data-type="code128" aria-pressed="true">Code 128</button>
+<button type="button" data-type="ean13" aria-pressed="false">EAN-13</button>
+<button type="button" data-type="upca" aria-pressed="false">UPC-A</button>
+</div>
+<div class="field">
+<label for="data" id="dataLabel">متن یا عدد</label>
+<textarea id="data" maxlength="160" autocomplete="off" spellcheck="false" placeholder="مثلاً: INV-2026-001"></textarea>
+<p class="hint" id="dataHint">برای Code 128 از حروف و اعداد انگلیسی و نشانه‌های قابل چاپ استفاده کنید.</p>
+</div>
+<div class="g">
+<div class="field">
+<label for="height">ارتفاع بارکد</label>
+<select id="height">
+<option value="70">۷۰ پیکسل</option><option value="90" selected>۹۰ پیکسل</option><option value="120">۱۲۰ پیکسل</option><option value="160">۱۶۰ پیکسل</option>
+</select>
+</div>
+<div class="field">
+<label for="showText">نمایش مقدار زیر بارکد</label>
+<select id="showText"><option value="yes" selected>نمایش داده شود</option><option value="no">مخفی باشد</option></select>
+</div>
+</div>
+<div class="actions">
+<button class="action" type="submit">ساخت بارکد</button>
+<button class="action" type="button" id="downloadSvg" disabled>دانلود SVG</button>
+<button class="action" type="button" id="downloadPng" disabled>دانلود PNG</button>
+<button class="action" type="button" id="copyValue" disabled>کپی مقدار</button>
+</div>
+<p id="error" role="alert"></p>
+</form>
+<section class="result" aria-live="polite" aria-label="پیش‌نمایش بارکد">
+<p class="result-head" id="resultTitle">پیش‌نمایش بارکد</p>
+<div class="preview" id="preview"></div>
+<p class="value" id="encodedValue" dir="ltr"></p>
+<p class="status" id="status">برای شروع، متن یا عدد را وارد کنید.</p>
+</section>
+<article class="copy">
+<h2>بارکد ساز آنلاین چیست؟</h2>
+<p>بارکد ساز ابزاری برای تبدیل متن یا شناسه‌های عددی به الگوی قابل‌خواندن برای بارکدخوان است. این ابزار می‌تواند بارکدهای خطی Code 128، EAN-13 و UPC-A را در مرورگر بسازد و خروجی تصویری آن‌ها را برای استفاده در برچسب، بسته‌بندی، انبار یا اسناد آماده کند.</p>
+<h2>کدام نوع بارکد را انتخاب کنم؟</h2>
+<h3>Code 128</h3>
+<p>Code 128 برای نگهداری رشته‌های ترکیبی از حروف انگلیسی، اعداد و نشانه‌های ASCII کاربرد دارد. این قالب برای شناسه‌های داخلی، شماره سفارش، کد پیگیری و برچسب‌های انبار گزینه‌ای انعطاف‌پذیر است. این نسخه از ابزار، حالت Code Set B را برای نویسه‌های قابل چاپ ASCII پشتیبانی می‌کند.</p>
+<h3>EAN-13</h3>
+<p>EAN-13 یک بارکد عددی ۱۳ رقمی است که در زنجیرهٔ تأمین و شناسایی کالا کاربرد دارد. دوازده رقم نخست داده را تشکیل می‌دهند و رقم سیزدهم رقم کنترل است. ابزار می‌تواند رقم کنترل را محاسبه کند یا رقم کنترل واردشده را اعتبارسنجی کند.</p>
+<h3>UPC-A</h3>
+<p>UPC-A برای شناسه‌های عددی ۱۲ رقمی کالا استفاده می‌شود. رقم پایانی آن رقم کنترل است. این قالب در ساختار فنی با EAN-13 دارای صفر ابتدایی متناظر است، اما در خروجی به شکل UPC-A نمایش داده می‌شود.</p>
+<h2>چطور بارکد مناسب بسازم؟</h2>
+<ul>
+<li>نوع بارکد را بر اساس سامانه یا بارکدخوان مقصد انتخاب کنید.</li>
+<li>مقدار را دقیق وارد کنید؛ فاصله یا رقم اشتباه می‌تواند شناسهٔ دیگری بسازد.</li>
+<li>برای EAN-13 و UPC-A رقم کنترل را وارد کنید یا اجازه دهید ابزار آن را محاسبه کند.</li>
+<li>برای چاپ، فضای سفید اطراف بارکد را حفظ کنید و خطوط را بیش از حد باریک نکنید.</li>
+<li>پیش از چاپ انبوه، بارکد را با دستگاه یا نرم‌افزار مقصد آزمایش کنید.</li>
+</ul>
+<h2>دانلود SVG یا PNG؛ کدام بهتر است؟</h2>
+<p>SVG یک قالب برداری است و هنگام بزرگ‌نمایی لبه‌های آن شارپ می‌ماند؛ بنابراین برای صفحه‌آرایی و چاپ معمولاً انتخاب مناسبی است. PNG یک تصویر پیکسلی است و برای اسناد، برنامه‌ها و جاهایی که تصویر معمولی لازم دارند کاربرد دارد. هنگام چاپ، اندازهٔ فیزیکی و وضوح مناسب را در نرم‌افزار صفحه‌آرایی تنظیم کنید.</p>
+<div class="faq">
+<h2>سوالات متداول</h2>
+<details><summary>آیا این ابزار کد QR هم می‌سازد؟</summary><p>خیر. این صفحه برای بارکدهای خطی Code 128، EAN-13 و UPC-A طراحی شده است. کد QR یک نماد دوبعدی جداگانه است و با بارکدهای خطی تفاوت دارد.</p></details>
+<details><summary>آیا می‌توانم متن فارسی را در Code 128 قرار دهم؟</summary><p>خیر. این پیاده‌سازی از نویسه‌های قابل چاپ ASCII در Code Set B پشتیبانی می‌کند و متن فارسی را مستقیم رمزگذاری نمی‌کند. برای متن فارسی از یک شناسهٔ سازگار یا روش دیگری استفاده کنید.</p></details>
+<details><summary>اگر رقم کنترل را ندانم چه کنم؟</summary><p>برای EAN-13 دوازده رقم و برای UPC-A یازده رقم وارد کنید. ابزار رقم کنترل را به‌صورت خودکار محاسبه و به بارکد اضافه می‌کند.</p></details>
+<details><summary>اگر رقم کنترل اشتباه باشد چه اتفاقی می‌افتد؟</summary><p>اگر تمام ۱۳ رقم EAN-13 یا ۱۲ رقم UPC-A را وارد کنید، ابزار رقم کنترل را بررسی می‌کند. در صورت ناسازگاری، پیام خطا نشان داده می‌شود و بارکد اشتباه ساخته نمی‌شود.</p></details>
+<details><summary>آیا بارکد ساخته‌شده برای فروش کالا معتبر است؟</summary><p>این ابزار الگوی فنی بارکد را تولید و رقم کنترل را بررسی می‌کند؛ اما مجوز یا شناسهٔ رسمی کالا صادر نمی‌کند. برای استفادهٔ تجاری، شناسهٔ معتبر و تخصیص‌یافته از مرجع مربوط را به‌کار ببرید.</p></details>
+<details><summary>آیا داده‌های من ذخیره یا ارسال می‌شوند؟</summary><p>خیر. تولید بارکد به‌صورت محلی در مرورگر انجام می‌شود. متن ورودی برای ساخت بارکد به سرور یا سرویس خارجی ارسال نمی‌شود و در حافظهٔ دائمی مرورگر ذخیره نمی‌شود.</p></details>
+</div>
+</article>
+</main>
+<footer>visbimash.xyz</footer>
+</div>
+<script>
+(function(){
+"use strict";
+const $=id=>document.getElementById(id);
+const patterns=[
+"212222","222122","222221","121223","121322","131222","122213","122312","132212","221213","221312","231212","112232","122132","122231","113222","123122","123221","223211","221132","221231","213212","223112","312131","311222","321122","321221","312212","322112","322211","212123","212321","232121","111323","131123","131321","112313","132113","132311","211313","231113","231311","112133","112331","132131","113123","113321","133121","313121","211331","231131","213113","213311","213131","311123","311321","331121","312113","312311","332111","314111","221411","431111","111224","111422","121124","121421","141122","141221","112214","112412","122114","122411","142112","142211","241211","221114","413111","241112","134111","111242","121142","121241","114212","124112","124211","411212","421112","421211","212141","214121","412121","111143","111341","131141","114113","114311","411113","411311","113141","114131","311141","411131","211412","211214","211232","2331112"
+];
+let currentType="code128",currentSvg="",currentRaw="";
+function setError(msg){$("error").textContent=msg}
+function setButtons(on){["downloadSvg","downloadPng","copyValue"].forEach(id=>$(id).disabled=!on)}
+function checksumEAN(s){
+ let sum=0;for(let i=0;i<s.length;i++)sum+=Number(s[i])*(i%2===0?1:3);
+ return String((10-(sum%10))%10)
+}
+function normalizeEAN(raw,n){
+ const s=raw.replace(/\s+/g,"");
+ if(!/^\d+$/.test(s))throw Error("برای این نوع بارکد فقط رقم‌های انگلیسی وارد کنید.");
+ if(s.length===n-1)return s+checksumEAN(s);
+ if(s.length===n){if(checksumEAN(s.slice(0,-1))!==s[n-1])throw Error("رقم کنترل واردشده معتبر نیست. مقدار را بررسی کنید.");return s}
+ throw Error("تعداد رقم‌ها باید "+(n-1)+" یا "+n+" رقم باشد.")
+}
+function makeEAN13(s,upc){
+ const L=["0001101","0011001","0010011","0111101","0100011","0110001","0101111","0111011","0110111","0001011"];
+ const G=["0100111","0110011","0011011","0100001","0011101","0111001","0000101","0010001","0001001","0010111"];
+ const R=["1110010","1100110","1101100","1000010","1011100","1001110","1010000","1000100","1001000","1110100"];
+ const first=["LLLLLL","LLGLGG","LLGGLG","LLGGGL","LGLLGG","LGGLLG","LGGGLL","LGLGLG","LGLGGL","LGGLGL"];
+ let bits="101",digits=s;
+ if(upc){digits="0"+s;bits+="";}
+ const parity=first[Number(digits[0])];
+ for(let i=1;i<=6;i++)bits+=(parity[i-1]==="L"?L:G)[Number(digits[i])];
+ bits+="01010";
+ for(let i=7;i<=12;i++)bits+=R[Number(digits[i])];
+ bits+="101";
+ return {bits,digits:upc?s:digits,display:upc?s:digits};
+}
+function encode128(text){
+ if(!text.length)throw Error("ابتدا متن یا عدد را وارد کنید.");
+ const codes=[104];
+ for(let i=0;i<text.length;i++){
+  const c=text.charCodeAt(i);
+  if(c<32||c>126)throw Error("Code 128 این ابزار فقط نویسه‌های قابل چاپ ASCII را می‌پذیرد. متن فارسی یا نویسهٔ کنترلی را حذف کنید.");
+  codes.push(c-32);
+ }
+ let sum=codes[0];for(let i=1;i<codes.length;i++)sum+=codes[i]*i;
+ codes.push(sum%103,106);
+ let bits="";for(const v of codes){const p=patterns[v];for(let j=0;j<p.length;j++)bits+=((j%2===0)?"1":"0").repeat(Number(p[j]));}
+ return {bits,display:text};
+}
+function svgFor(bits,display,height,showText){
+ const quiet=12,barH=Number(height),textH=showText?26:0,totalH=barH+textH+12,width=bits.length+quiet*2;
+ let rects="",x=quiet;
+ for(let i=0;i<bits.length;){
+  if(bits[i]==="1"){let j=i+1;while(j<bits.length&&bits[j]==="1")j++;rects+=`<rect x="${x+i}" y="0" width="${j-i}" height="${barH}"/>`;i=j}
+  else i++;
+ }
+ const label=showText?`<text x="${width/2}" y="${barH+21}" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#111" direction="ltr">${xml(display)}</text>`:"";
+ return `<svg xmlns="http://www.w3.org/2000/svg" width="${width*3}" height="${totalH*3}" viewBox="0 0 ${width} ${totalH}" role="img" aria-label="بارکد ${xml(display)}"><rect width="100%" height="100%" fill="#fff"/><g fill="#111">${rects}</g>${label}</svg>`;
+}
+function xml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]))}
+function generate(){
+ setError("");const raw=$("data").value.trim();if(!raw){setError("ابتدا مقدار موردنظر را وارد کنید.");return}
+ try{
+  let result;
+  if(currentType==="code128")result=encode128(raw);
+  else if(currentType==="ean13"){const s=normalizeEAN(raw,13);result=makeEAN13(s,false)}
+  else {const s=normalizeEAN(raw,12);result=makeEAN13(s,true)}
+  currentRaw=result.display;
+  currentSvg=svgFor(result.bits,result.display,$("height").value,$("showText").value==="yes");
+  $("preview").innerHTML=currentSvg;
+  $("encodedValue").textContent=result.display;
+  $("resultTitle").textContent="پیش‌نمایش "+({code128:"Code 128",ean13:"EAN-13",upca:"UPC-A"}[currentType]);
+  $("status").textContent="بارکد با موفقیت ساخته شد. پیش از چاپ، آن را با بارکدخوان مقصد آزمایش کنید.";
+  setButtons(true);
+ }catch(e){currentSvg="";$("preview").innerHTML="";$("encodedValue").textContent="";$("status").textContent="";setButtons(false);setError(e.message||"ساخت بارکد انجام نشد.")}
+}
+function updateType(type){
+ currentType=type;
+ document.querySelectorAll("[data-type]").forEach(b=>{const on=b.dataset.type===type;b.classList.toggle("on",on);b.setAttribute("aria-pressed",String(on))});
+ $("data").value="";$("preview").innerHTML="";$("encodedValue").textContent="";$("status").textContent="برای شروع، مقدار را وارد کنید.";setError("");setButtons(false);
+ if(type==="code128"){$("dataLabel").textContent="متن یا عدد";$("data").placeholder="مثلاً: INV-2026-001";$("dataHint").textContent="حروف و اعداد انگلیسی و نشانه‌های قابل چاپ ASCII.";$("data").maxLength=160}
+ if(type==="ean13"){$("dataLabel").textContent="شناسهٔ عددی کالا";$("data").placeholder="۱۲ یا ۱۳ رقم";$("dataHint").textContent="۱۲ رقم وارد کنید تا رقم کنترل محاسبه شود، یا هر ۱۳ رقم را برای اعتبارسنجی بنویسید.";$("data").maxLength=20}
+ if(type==="upca"){$("dataLabel").textContent="شناسهٔ عددی کالا";$("data").placeholder="۱۱ یا ۱۲ رقم";$("dataHint").textContent="۱۱ رقم وارد کنید تا رقم کنترل محاسبه شود، یا هر ۱۲ رقم را برای اعتبارسنجی بنویسید.";$("data").maxLength=20}
+}
+document.querySelectorAll("[data-type]").forEach(b=>b.addEventListener("click",()=>updateType(b.dataset.type)));
+$("form").addEventListener("submit",e=>{e.preventDefault();generate()});
+$("height").addEventListener("change",()=>{if(currentSvg)generate()});
+$("showText").addEventListener("change",()=>{if(currentSvg)generate()});
+function saveBlob(blob,name){const u=URL.createObjectURL(blob),a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+$("downloadSvg").addEventListener("click",()=>{if(currentSvg)saveBlob(new Blob([currentSvg],{type:"image/svg+xml;charset=utf-8"}),"barcode-"+currentType+".svg")});
+$("downloadPng").addEventListener("click",()=>{if(!currentSvg)return;const blob=new Blob([currentSvg],{type:"image/svg+xml"}),url=URL.createObjectURL(blob),img=new Image();img.onload=()=>{const c=document.createElement("canvas"),scale=1;c.width=img.width*scale;c.height=img.height*scale;const ctx=c.getContext("2d");ctx.fillStyle="#fff";ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(img,0,0,c.width,c.height);c.toBlob(p=>{if(p)saveBlob(p,"barcode-"+currentType+".png");URL.revokeObjectURL(url)},"image/png")};img.onerror=()=>{URL.revokeObjectURL(url);setError("ساخت تصویر PNG در این مرورگر ممکن نشد. فایل SVG را دریافت کنید.")};img.src=url});
+$("copyValue").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(currentRaw);$("status").textContent="مقدار بارکد کپی شد."}catch(e){setError("دسترسی کپی در این مرورگر فراهم نیست.")}});
+})();
+</script>
+</body>
+</html>
